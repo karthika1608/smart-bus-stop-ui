@@ -1,0 +1,254 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: linear-gradient(160deg, #1f2937, #111827);
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+/* Mobile App Container */
+.app {
+  width: 360px;
+  min-height: 740px;
+  background: #f9fafb;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Header */
+.header {
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  padding: 25px 20px;
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Content Area */
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Card */
+.card {
+  background: white;
+  border-radius: 18px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* Button */
+.button {
+  width: 100%;
+  padding: 16px;
+  margin-bottom: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  transition: 0.2s ease;
+}
+
+.button:active {
+  transform: scale(0.96);
+}
+
+/* Status Box */
+.status {
+  padding: 16px;
+  border-radius: 14px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  background: #e5e7eb;
+  transition: 0.4s ease;
+}
+
+/* Bottom Navigation */
+.nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 14px 0;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.nav a.active {
+  color: #4f46e5;
+}
+/* Subtitle */
+.sub {
+  font-size: 13px;
+  opacity: 0.9;
+  margin-top: 4px;
+}
+
+/* Status Card */
+.status-card {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: white;
+  padding: 20px;
+  border-radius: 18px;
+  margin-bottom: 25px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Main Primary Button */
+.main-btn {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+  color: white;
+  transition: 0.2s ease;
+}
+
+.main-btn:active {
+  transform: scale(0.96);
+}
+
+/* Secondary Buttons */
+.secondary-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 14px;
+  border: none;
+  font-size: 14px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  background: #f3f4f6;
+  color: #374151;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+.secondary-btn:active {
+  transform: scale(0.96);
+}
+/* Insight Cards Layout */
+.insight-card {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background: white;
+  transition: 0.3s ease;
+}
+
+.insight-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Icon Circle */
+.icon {
+  font-size: 28px;
+  background: #f3f4f6;
+  padding: 12px;
+  border-radius: 50%;
+}
+
+/* Color Themes */
+.elderly { border-left: 6px solid #8b5cf6; }
+.worker  { border-left: 6px solid #f59e0b; }
+.blind   { border-left: 6px solid #10b981; }
+.driver  { border-left: 6px solid #3b82f6; }
+
+.insight-card h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.insight-card p {
+  font-size: 13px;
+  color: #4b5563;
+}
+/* Design Flow */
+.design-flow {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.flow-box {
+  background: #eef2ff;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.highlight {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+}
+
+.arrow {
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #6b7280;
+}
+
+/* Component Cards */
+.design-card {
+  background: white;
+  padding: 18px;
+  border-radius: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  transition: 0.3s ease;
+}
+
+.design-card:hover {
+  transform: translateY(-4px);
+}
+
+.design-card h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.design-card p {
+  font-size: 13px;
+  color: #4b5563;
+}
